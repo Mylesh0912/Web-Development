@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FreshMart - Online Grocery Store</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: linear-gradient(to right, #ffecd2, #fcb69f);
+    }
+
+    header {
+        background: linear-gradient(to right, #00c6ff, #0072ff);
+        color: white;
+        padding: 20px;
+        text-align: center;
+    }
+
+    nav {
+        background-color: #ff6f61;
+        padding: 10px;
+        text-align: center;
+    }
+
+    nav a {
+        color: white;
+        text-decoration: none;
+        margin: 0 15px;
+        font-weight: bold;
+    }
+
+    nav a:hover {
+        color: yellow;
+    }
+
+    .hero {
+        text-align: center;
+        padding: 40px;
+        color: #333;
+    }
+
+    .products {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .product-card {
+        background: white;
+        border-radius: 15px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        padding: 15px;
+        text-align: center;
+        transition: transform 0.3s;
+    }
+
+    .product-card:hover {
+        transform: scale(1.05);
+    }
+
+    .product-card img {
+        width: 100%;
+        height: 150px;
+        object-fit: cover;
+        border-radius: 10px;
+    }
+
+    .price {
+        color: green;
+        font-weight: bold;
+        font-size: 18px;
+    }
+
+    button {
+        background: linear-gradient(to right, #ff512f, #dd2476);
+        border: none;
+        color: white;
+        padding: 10px 15px;
+        border-radius: 25px;
+        cursor: pointer;
+        margin-top: 10px;
+    }
+
+    button:hover {
+        opacity: 0.8;
+    }
+
+    footer {
+        background: #333;
+        color: white;
+        text-align: center;
+        padding: 15px;
+        margin-top: 20px;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🛒 FreshMart Online Grocery</h1>
+    <p>Fresh Products Delivered to Your Doorstep</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Vegetables</a>
+    <a href="#">Fruits</a>
+    <a href="#">Dairy</a>
+    <a href="#">Contact</a>
+</nav>
+
+<section class="hero">
+    <h2>Welcome to FreshMart!</h2>
+    <p>Enjoy fresh groceries at amazing prices 🌈</p>
+</section>
+
+<section class="products">
+
+    <div class="product-card">
+        <img src="https://via.placeholder.com/200x150/ff7f7f/333?text=Tomatoes" alt="Tomatoes">
+        <h3>Fresh Tomatoes</h3>
+        <p class="price">$2.99 / kg</p>
+        <button>Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="https://via.placeholder.com/200x150/77dd77/333?text=Apples" alt="Apples">
+        <h3>Red Apples</h3>
+        <p class="price">$3.49 / kg</p>
+        <button>Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="https://via.placeholder.com/200x150/87cefa/333?text=Milk" alt="Milk">
+        <h3>Fresh Milk</h3>
+        <p class="price">$1.99 / liter</p>
+        <button>Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="https://via.placeholder.com/200x150/fdfd96/333?text=Bread" alt="Bread">
+        <h3>Whole Wheat Bread</h3>
+        <p class="price">$2.49</p>
+        <button>Add to Cart</button>
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 FreshMart | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
